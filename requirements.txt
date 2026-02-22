@@ -1,0 +1,14 @@
+streamlit>=1.30.0
+pillow>=9.0.0
+tqdm
+scikit-image
+numpy
+nibabel
+matplotlib
+torch
+torchvision
+scikit-learn
+opencv-python
+seaborn
+pandas
+hd-bet

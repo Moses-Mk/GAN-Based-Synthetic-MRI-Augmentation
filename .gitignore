@@ -1,0 +1,72 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# =========================
+# Virtual Environment
+# =========================
+venv/
+.env/
+.env.local
+
+# =========================
+# Streamlit
+# =========================
+.streamlit/
+
+# =========================
+# OS / Editor junk
+# =========================
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Temporary / Output files
+# =========================
+outputs/
+results/
+temp/
+
+# =========================
+# Trained models (added later)
+# =========================
+
+*.pt
+*.pth
+
+# =========================
+# Dataset files (ADNI etc.)
+# =========================
+# Ignore data
+data/
+Dataset/
+slices_256/
+processed/
+*.nii
+*.nii.gz
+*.png
+*.pt
+*.pth
+*.ckpt
+synthetic/
+gan_cn/
+gan_data/
+gan_data2/
+gan_data3/
+gan_emci/
+gan_cn/
+gan_split/
+venv/
+
